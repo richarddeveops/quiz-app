@@ -1,26 +1,30 @@
 # Recall — Knowledge Check
 
-A short quiz experience with answer feedback and a final score.
-
-## Run locally
-
-Open `index.html` in a modern browser. No build step or package installation is required.
+A short front-end quiz covering HTML, CSS, and JavaScript basics.
 
 ## Features
 
-- Responsive, semantic HTML structure.
-- Separate CSS and JavaScript files using relative paths.
-- Answer a short set of questions and review your score.
-- No backend or private credentials are required for the current demo.
+- Multiple-choice questions
+- Answer validation
+- Score tracking
+- Replay support
 
-## Data and limitations
+## Run locally
 
-Browser storage is local to this device and browser. Demo records and simulated checkout are clearly identified. Any live API integration is documented in the interface and must be verified before being described as live.
+Open `index.html` in a modern browser. No package installation or build step is required.
 
-## Publish with GitHub Pages
+## Technology
 
-In repository settings, enable Pages from the `main` branch and the root folder. All asset paths are relative, so the project can be hosted from a repository subpath.
+Semantic HTML, project-specific CSS, and beginner-readable vanilla JavaScript. JavaScript is limited to app logic and state; CSS owns layout and visual presentation.
 
-## License
+## Data and privacy
 
-Add a license before redistributing this project.
+App data is stored in this browser only where local storage is used. Clearing browser site data removes locally stored items.
+
+## GitHub Pages
+
+Publish the `main` branch from the repository root in GitHub Pages settings. Asset paths are relative to the repository root, so the project supports repository subpaths.
+
+## Limitations
+
+This is a front-end project. It does not require a private backend or expose credentials.
